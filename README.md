@@ -8,9 +8,9 @@
 
 | Ресурс | Ссылка |
 |---|---|
-| 🎬 Приложение (сайт репозитория) | https://theqwerplay.github.io/film-club-ui/ |
-| 📖 Документация сервера | https://theqwerplay.github.io/film-club-voting/ |
-| 🧩 Репозиторий сервера | https://github.com/TheQwerPlay/film-club-voting |
+| Приложение (сайт репозитория) | https://theqwerplay.github.io/film-club-ui/ |
+| Документация сервера | https://theqwerplay.github.io/film-club-voting/ |
+| Репозиторий сервера | https://github.com/TheQwerPlay/film-club-voting |
 
 ## Сервер: имя Docker-образа и запуск
 
